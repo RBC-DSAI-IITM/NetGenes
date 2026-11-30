@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "NetGenes"
+type: software
+abstract: "Essentiality predictions for more than 2.1 million genes across 2,700+ bacteria, made by machine learning on features from protein interaction networks."
+authors:
+  - given-names: "Vimaladhasan"
+    family-names: "Senthamizhan"
+  - given-names: "Balaraman"
+    family-names: "Ravindran"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/rbc-dsai-iitm/NetGenes"
+url: "https://ramanlab.github.io/software/netgenes/"
+preferred-citation:
+  type: article
+  title: "NetGenes: A database of essential genes predicted using features from interaction networks"
+  authors:
+    - given-names: "Vimaladhasan"
+      family-names: "Senthamizhan"
+    - given-names: "Balaraman"
+      family-names: "Ravindran"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "Frontiers in Genetics"
+  year: 2021
+  volume: "12"
+  start: "722198"
+  doi: "10.3389/fgene.2021.722198"
+
